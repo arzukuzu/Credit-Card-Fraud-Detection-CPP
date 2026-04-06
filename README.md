@@ -15,6 +15,18 @@ Bu çalışma, 284807 işlem verisi arasından **V14** parametresini analiz eder
 
 ---
 
+###  Neden C++? 
+
+Bu proje normal şartlarda yüksek seviyeli dillerle (Python, R vb.) daha hızlı prototiplenebilir olsa da, bu çalışma için bilinçli **C++** tercih edilmiştir. Bunun temel nedenleri şunlardır:
+
+* **Algoritma Disiplini:** C++ kullanımı, veri yapılarını ve kontrol akışlarını en temel seviyede kurmayı zorunlu kılarak algoritma kurma yeteneğimi geliştirmiştir.
+* **Düşük Seviyeli Kontrol:** Bellek yönetimi (`Memory Management`) ve `Pointer` kullanımı gibi kritik bilgisayar bilimi kavramlarını gerçek bir senaryo üzerinde uygulamak hedeflenmiştir.
+* **Performans ve Otonom Sistem Hazırlığı:** Gelecekteki otonom sürüş yazılım mühendisliği hedeflerim doğrultusunda, veritabanı işlemlerini sistem kaynaklarını en verimli kullanan dille (C++) tecrübe etmek amaçlanmıştır.
+
+> "Bu proje bir 'hız' projesi değil, bir 'derinlemesine öğrenme' ve mühendislik disiplini çalışmasıdır."
+
+---
+
 ### 💻 Kod Yapısı ve Mantığı
 
 Proje temel olarak üç ana sütun üzerine inşa edilmiştir:
